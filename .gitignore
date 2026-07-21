@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Next.js and build output
+.next/
+out/
+dist/
+build/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source archive and extracted discovery material
+/odl
+/reference/
+*.zip
+*.tar
+*.tgz
+*.gz
+
+# Tests, reports, and temporary browser output
+/playwright-report/
+/test-results/
+/blob-report/
+/coverage/
+/screenshots/
+/.lighthouseci/
+/lighthouse-reports/
+*.lighthouse.json
+
+# Vercel and local tooling
+.vercel/
+.turbo/
+*.tsbuildinfo
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+npm-debug.log*

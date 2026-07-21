@@ -1,0 +1,35 @@
+{
+  "name": "ellipsys-website-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./node_modules/next/dist/bin/next dev",
+    "build": "node ./node_modules/next/dist/bin/next build",
+    "postbuild": "node scripts/strip-static-runtime.mjs",
+    "start": "node ./node_modules/next/dist/bin/next start",
+    "lint": "node ./node_modules/eslint/bin/eslint.js .",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "test:e2e": "node ./node_modules/@playwright/test/cli.js test",
+    "test:e2e:chromium": "node ./node_modules/@playwright/test/cli.js test --project=chromium",
+    "validate:html": "node scripts/validate-html.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.11",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.2.11",
+    "html-validate": "11.0.0",
+    "lighthouse": "12.6.1",
+    "typescript": "6.0.3"
+  },
+  "overrides": {
+    "postcss": "8.5.21"
+  }
+}
